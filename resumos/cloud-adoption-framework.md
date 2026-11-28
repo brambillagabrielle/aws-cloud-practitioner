@@ -7,8 +7,6 @@
 
 O resumo abaixo se baseia nas **descrições de cada uma das Perspectivas do CAF e suas respectivas capacidades**, acessível através deste [link](https://docs.aws.amazon.com/pt_br/whitepapers/latest/overview-aws-cloud-adoption-framework/foundational-capabilities.html).
 
-![cloud-adoption-2.png](https://docs.aws.amazon.com/images/whitepapers/latest/overview-aws-cloud-adoption-framework/images/cloud-adoption-2.png)
-
 | Perspectiva         | Resumo                                                                |
 | ------------------- | --------------------------------------------------------------------- |
 | 💼 ***Negócios***   | Investimentos e garantir o valor da adoção da nuvem                   |
@@ -17,3 +15,5 @@ O resumo abaixo se baseia nas **descrições de cada uma das Perspectivas do CAF
 | 🏗️ ***Plataforma*** | Acelerar entregas e garantir escalabilidade                           |
 | 🛡️ ***Segurança***  | Garantir confidencialidade, integridade e disponibilidade             |
 | ⚙️ ***Operações***  | Entrega e automação de serviços de nuvem para garantir confiabilidade |
+
+![cloud-adoption-2.png](https://docs.aws.amazon.com/images/whitepapers/latest/overview-aws-cloud-adoption-framework/images/cloud-adoption-2.png)
